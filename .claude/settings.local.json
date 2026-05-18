@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 8000)",
+      "Bash(curl -s -o NUL -w \"%{http_code}\" http://localhost:8000/)",
+      "Bash(curl -s \"https://cdn.prod.website-files.com/65f44076d485843526432d17/65f45f87e68310dc9fc60e4e_logo-letter_01.svg\")",
+      "Bash(awk 'NR==547,NR==558' index.html)",
+      "Bash(awk 'NR==6305' index.html)",
+      "Bash(ls -la .. | head -20)",
+      "WebFetch(domain:www.facebook.com)",
+      "Bash(mkdir -p \"assets/exodus\" && cp \"/c/Users/Mukona Mamaila/Downloads/exodus/\"*.jpg \"assets/exodus/\" && ls \"assets/exodus/\")",
+      "Bash(mv \"487241095_1229679318718150_7883402653203047049_n.jpg\" \"hero_01_gold18.jpg\")",
+      "Bash(mv \"482017779_1215860070100075_5729806388271927975_n.jpg\" \"hero_02_miss2mrs.jpg\")",
+      "Bash(mv \"455011705_1057350002617750_2383994798925271465_n.jpg\" \"hero_03_candelabra.jpg\")",
+      "Bash(mv \"486253715_1227652472254168_6363813136406958172_n.jpg\" \"trail_01_copper.jpg\")",
+      "Bash(mv \"117758595_2606480879564614_4709562613020355140_n.jpg\" \"trail_02_frozen.jpg\")",
+      "Bash(python -c ' *)",
+      "Bash(gh auth *)",
+      "Bash(gh --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
